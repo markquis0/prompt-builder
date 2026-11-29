@@ -3278,5 +3278,35 @@
     "newHash": "a3976fa8fde5f178542d5ea0a9b351c07e3acbde4d87947ddd11ad4802aaa126",
     "reviewed": false,
     "learnImpacting": false
+  },
+  {
+    "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+    "vendor": "Anthropic",
+    "pageTitle": "Prompting best practices",
+    "detectedAt": "2026-11-29T16:45:46.690Z",
+    "oldHash": "23e2f9401d3b839d3763377b9bdeae3c098976946ce65cb55ede9e1b21cd516d",
+    "newHash": "4e9e0d912efa3bf9fa549e6d1fdbc20caa55cc44fac14566445aa0d6c0a7fd2c",
+    "reviewed": false,
+    "learnImpacting": false
+  },
+  {
+    "url": "https://developer.meta.com/ai/docs/how-to-guides/prompting/",
+    "vendor": "Meta",
+    "pageTitle": "Prompt engineering how-to",
+    "detectedAt": "2026-11-29T16:45:50.430Z",
+    "oldHash": "6e861226dcb605472917dff7c8bffcd0212e98ed63535ee9d0ef8a7cbe7be606",
+    "newHash": "3e115377dd864de310f656d1710c3593daeedd2a3e1f93e7cf31298791230246",
+    "reviewed": false,
+    "learnImpacting": false
+  },
+  {
+    "url": "https://docs.mistral.ai/models/best-practices/prompt-engineering",
+    "vendor": "Mistral",
+    "pageTitle": "Prompt engineering best practices",
+    "detectedAt": "2026-11-29T16:45:50.699Z",
+    "oldHash": "8326d3307c00f838887f3f9ced26b126d95cd9d3928b97e13068d9b90c0c0b73",
+    "newHash": "02ddec92c6ed680c98dbc44645b16fe6fc32133f100f8c6d695886de72662985",
+    "reviewed": false,
+    "learnImpacting": false
   }
 ]
