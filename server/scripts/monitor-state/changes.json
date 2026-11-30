@@ -3308,5 +3308,25 @@
     "newHash": "02ddec92c6ed680c98dbc44645b16fe6fc32133f100f8c6d695886de72662985",
     "reviewed": false,
     "learnImpacting": false
+  },
+  {
+    "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview",
+    "vendor": "Anthropic",
+    "pageTitle": "Prompt engineering overview",
+    "detectedAt": "2026-11-30T20:52:53.794Z",
+    "oldHash": "853e7fafa333505a1f68c4f0c6d10e6dbae4e640caab7eaffe8076549bc6e8b3",
+    "newHash": "9ad78487b9b153bef3682b6607d3631e2187a2ec4e71fbcc6d4f7856d1648ee3",
+    "reviewed": false,
+    "learnImpacting": true
+  },
+  {
+    "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+    "vendor": "Anthropic",
+    "pageTitle": "Prompting best practices",
+    "detectedAt": "2026-11-30T20:52:55.702Z",
+    "oldHash": "4e9e0d912efa3bf9fa549e6d1fdbc20caa55cc44fac14566445aa0d6c0a7fd2c",
+    "newHash": "edc2a56c89ddfe5fcbac8b856bb40a9be73b69c1442f71c2b8d848c6c06a69fa",
+    "reviewed": false,
+    "learnImpacting": false
   }
 ]
