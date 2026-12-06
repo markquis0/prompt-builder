@@ -3508,5 +3508,35 @@
     "newHash": "eabe64a3384497b3b310f52d13206061dafc72c12e77c02737cc281f5c4fe0eb",
     "reviewed": false,
     "learnImpacting": false
+  },
+  {
+    "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview",
+    "vendor": "Anthropic",
+    "pageTitle": "Prompt engineering overview",
+    "detectedAt": "2026-12-06T16:51:18.246Z",
+    "oldHash": "dd51c6e7d2d96336d4109441ba9266e3821a4cc90a58c220979df1aff0ac93ab",
+    "newHash": "0479b0b9ac9e645472f69543436983f664319d623506dda2b02e9537b4ced49a",
+    "reviewed": false,
+    "learnImpacting": true
+  },
+  {
+    "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+    "vendor": "Anthropic",
+    "pageTitle": "Prompting best practices",
+    "detectedAt": "2026-12-06T16:51:20.196Z",
+    "oldHash": "eabe64a3384497b3b310f52d13206061dafc72c12e77c02737cc281f5c4fe0eb",
+    "newHash": "a31c5e2883ba85e84c91762f18f9cc9cfc42082637fbdb6ba732f4ba807a96b3",
+    "reviewed": false,
+    "learnImpacting": false
+  },
+  {
+    "url": "https://developer.meta.com/ai/docs/how-to-guides/prompting/",
+    "vendor": "Meta",
+    "pageTitle": "Prompt engineering how-to",
+    "detectedAt": "2026-12-06T16:51:24.732Z",
+    "oldHash": "8b629b6236c127ac2c21df813a6248d7ad998bdf6449763f2280beaa6a6ce5b7",
+    "newHash": "2f68ec54cc8313ca61287ebac125ad5f171ae52dd6c17b18a0d08e4a916e3588",
+    "reviewed": false,
+    "learnImpacting": false
   }
 ]
