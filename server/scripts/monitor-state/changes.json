@@ -3638,5 +3638,65 @@
     "newHash": "999129afb918d6db2cc627063a15c90a3d77acd38118ec08de65b6b3f34a57a8",
     "reviewed": false,
     "learnImpacting": false
+  },
+  {
+    "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview",
+    "vendor": "Anthropic",
+    "pageTitle": "Prompt engineering overview",
+    "detectedAt": "2026-12-11T01:10:24.666Z",
+    "oldHash": "112e55080e47533f516315c0aa8e6966e92cb11441cb9453289539ac7e06389b",
+    "newHash": "09bad1a4601c4e125ac467034a1aa5e55b5731e4b41d4c6909966df4dc48fc79",
+    "reviewed": false,
+    "learnImpacting": true
+  },
+  {
+    "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+    "vendor": "Anthropic",
+    "pageTitle": "Prompting best practices",
+    "detectedAt": "2026-12-11T01:10:26.672Z",
+    "oldHash": "3d431ec2140c3fd02d1cac566cc454d0108797e99c61dc88c772ece90cd380e6",
+    "newHash": "7969df828284ea2bd9d97e70c8d4698923874c2b3270961dc1e0edaae20efed8",
+    "reviewed": false,
+    "learnImpacting": false
+  },
+  {
+    "url": "https://ai.google.dev/gemini-api/docs/prompting-strategies",
+    "vendor": "Google",
+    "pageTitle": "Prompt design strategies",
+    "detectedAt": "2026-12-11T01:10:27.633Z",
+    "oldHash": "87ba79deaf80a02122cc3bf9c7d93bdb20c391823d0387f67b781fe0bb9c975a",
+    "newHash": "cdf64c8e5518ace8c9851f74fe87cd2e4e2ad493edaa3b58756f600644d7fafc",
+    "reviewed": false,
+    "learnImpacting": false
+  },
+  {
+    "url": "https://ai.google.dev/gemini-api/docs/whats-new-gemini-3.5",
+    "vendor": "Google",
+    "pageTitle": "Gemini 3.5 Flash notes",
+    "detectedAt": "2026-12-11T01:10:29.345Z",
+    "oldHash": "999129afb918d6db2cc627063a15c90a3d77acd38118ec08de65b6b3f34a57a8",
+    "newHash": "25c0c933dd1c1158d0d3c0c9d9f697e54ef4a05a3103b1e7b1509108e889e93c",
+    "reviewed": false,
+    "learnImpacting": false
+  },
+  {
+    "url": "https://developer.meta.com/ai/docs/how-to-guides/prompting/",
+    "vendor": "Meta",
+    "pageTitle": "Prompt engineering how-to",
+    "detectedAt": "2026-12-11T01:10:31.119Z",
+    "oldHash": "fc09d6e36a959b35e301a6948b726dfedd9005b40f0f49166d235077d7b48cad",
+    "newHash": "2dcf7840a7c1cae9a467f19ab24bac95d09b6524df5542e7f1a8282ce0f4cd56",
+    "reviewed": false,
+    "learnImpacting": false
+  },
+  {
+    "url": "https://docs.mistral.ai/models/best-practices/prompt-engineering",
+    "vendor": "Mistral",
+    "pageTitle": "Prompt engineering best practices",
+    "detectedAt": "2026-12-11T01:10:31.370Z",
+    "oldHash": "f286848bf4f154f72e46dfb97cca55a6aead1e5a6fa661576122151cbf4fa456",
+    "newHash": "8fd70740fbbe05a4f29124c029992df66eb2e04f6526a127a83280c125c2aeec",
+    "reviewed": false,
+    "learnImpacting": false
   }
 ]
