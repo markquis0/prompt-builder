@@ -3698,5 +3698,55 @@
     "newHash": "8fd70740fbbe05a4f29124c029992df66eb2e04f6526a127a83280c125c2aeec",
     "reviewed": false,
     "learnImpacting": false
+  },
+  {
+    "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview",
+    "vendor": "Anthropic",
+    "pageTitle": "Prompt engineering overview",
+    "detectedAt": "2026-12-12T01:13:22.522Z",
+    "oldHash": "09bad1a4601c4e125ac467034a1aa5e55b5731e4b41d4c6909966df4dc48fc79",
+    "newHash": "8a0c06a11ea97f77c0e974295c0a362e1fa5d01749f4a410aa36a03299513de3",
+    "reviewed": false,
+    "learnImpacting": true
+  },
+  {
+    "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+    "vendor": "Anthropic",
+    "pageTitle": "Prompting best practices",
+    "detectedAt": "2026-12-12T01:13:24.514Z",
+    "oldHash": "7969df828284ea2bd9d97e70c8d4698923874c2b3270961dc1e0edaae20efed8",
+    "newHash": "f5c701f9e274b054a0b87b057790bcc446b0de5e34c5d0aa17ce4bdef8ff605e",
+    "reviewed": false,
+    "learnImpacting": false
+  },
+  {
+    "url": "https://developers.openai.com/api/docs/guides/prompt-guidance.md",
+    "vendor": "OpenAI",
+    "pageTitle": "Prompt guidance hub",
+    "detectedAt": "2026-12-12T01:13:24.827Z",
+    "oldHash": "2e2f20c8dcd8d5572c8f366d746b92f4f0ca92301423d60be99e36dd3dd370b8",
+    "newHash": "f8fe75f6ad6f44ad1cfb7d0454e5235fe3317f43fe536b23b4f78d031fd760c0",
+    "reviewed": false,
+    "learnImpacting": false
+  },
+  {
+    "url": "https://ai.google.dev/gemini-api/docs/prompting-strategies",
+    "vendor": "Google",
+    "pageTitle": "Prompt design strategies",
+    "detectedAt": "2026-12-12T01:13:25.430Z",
+    "oldHash": "cdf64c8e5518ace8c9851f74fe87cd2e4e2ad493edaa3b58756f600644d7fafc",
+    "newHash": "d3e3dad7b76e84be97e389c41bb5e8bc01e539b1355e9f384d40c827f46f822c",
+    "reviewed": false,
+    "learnImpacting": false
+  },
+  {
+    "url": "https://ai.google.dev/gemini-api/docs/whats-new-gemini-3.5",
+    "vendor": "Google",
+    "pageTitle": "Gemini 3.5 Flash notes",
+    "detectedAt": "2026-12-12T01:13:27.292Z",
+    "oldHash": "25c0c933dd1c1158d0d3c0c9d9f697e54ef4a05a3103b1e7b1509108e889e93c",
+    "newHash": "937c0eda9cae439cd151e5c1bc46ab5a63e186c7b156b5efacc8678e6350fe52",
+    "reviewed": false,
+    "learnImpacting": false
   }
 ]
