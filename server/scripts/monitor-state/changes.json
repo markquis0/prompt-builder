@@ -3828,5 +3828,25 @@
     "newHash": "d213c812cc5df37d4970cbb2f994f9fb01312c42c0c27def8f4a6d29f8b309c4",
     "reviewed": false,
     "learnImpacting": false
+  },
+  {
+    "url": "https://developer.meta.com/ai/docs/how-to-guides/prompting/",
+    "vendor": "Meta",
+    "pageTitle": "Prompt engineering how-to",
+    "detectedAt": "2026-12-16T03:30:04.646Z",
+    "oldHash": "9bb8fb73ef1b0b6ac2e8a8ab5c1fd03864233932133dd5838498b54ee4cd81d4",
+    "newHash": "f37cb8a6024ece84d31349f35caabb636db029d16268928f7b66b00010889e84",
+    "reviewed": false,
+    "learnImpacting": false
+  },
+  {
+    "url": "https://api-docs.deepseek.com/",
+    "vendor": "DeepSeek",
+    "pageTitle": "API documentation",
+    "detectedAt": "2026-12-16T03:30:11.617Z",
+    "oldHash": "bc68392aab8bd004bc9d725715abc7193cdfcdc9d328ebd31ebf0dbb0b36d6d9",
+    "newHash": "4cbb5c4dcee0b49ae4575aeff4e890af8a5b8973119b7626cba634319a8a9804",
+    "reviewed": false,
+    "learnImpacting": false
   }
 ]
