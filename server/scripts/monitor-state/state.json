@@ -1,16 +1,16 @@
 {
   "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview": {
-    "hash": "88ee711b5bfc607af483103116480dc5c63286b9e37223f502a3e35f33f0a237",
-    "lastCheckedAt": "2026-12-18T14:44:13.999Z",
-    "lastChangedAt": "2026-12-18T14:44:13.999Z",
+    "hash": "939e3612e5895dd59a010ce67d41735dc0391a0eda86185000180be955f2c5ca",
+    "lastCheckedAt": "2026-12-20T14:07:04.596Z",
+    "lastChangedAt": "2026-12-20T14:07:04.596Z",
     "consecutiveFailures": 0,
     "status": "ok",
     "changedThisRun": true
   },
   "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices": {
-    "hash": "dbad817b7459da7d12ae7c1b925dead678e5e19edc945dc0694afc131477165b",
-    "lastCheckedAt": "2026-12-18T14:44:15.966Z",
-    "lastChangedAt": "2026-12-18T14:44:15.966Z",
+    "hash": "ace7807a9b4a9010e1173abd45c09def836c35dabab3557152331f7496260f94",
+    "lastCheckedAt": "2026-12-20T14:07:06.568Z",
+    "lastChangedAt": "2026-12-20T14:07:06.568Z",
     "consecutiveFailures": 0,
     "status": "ok",
     "changedThisRun": true
@@ -19,7 +19,7 @@
     "hash": "f8fe75f6ad6f44ad1cfb7d0454e5235fe3317f43fe536b23b4f78d031fd760c0",
     "etag": "W/\"bfe490b06b21ba5930faacd34c37d314\"",
     "lastModified": "Sat, 12 Dec 2026 01:12:46 GMT",
-    "lastCheckedAt": "2026-12-18T14:44:16.170Z",
+    "lastCheckedAt": "2026-12-20T14:07:06.839Z",
     "lastChangedAt": "2026-12-12T01:13:24.827Z",
     "consecutiveFailures": 0,
     "status": "ok",
@@ -36,17 +36,17 @@
     "changedThisRun": true
   },
   "https://ai.google.dev/gemini-api/docs/prompting-strategies": {
-    "hash": "0f6ca1b84f0bc27c1beaa4eea9492447527ed93c702c4aa6840105a069810162",
-    "lastCheckedAt": "2026-12-18T14:44:17.002Z",
-    "lastChangedAt": "2026-12-18T14:44:17.002Z",
+    "hash": "ed06c44d6b59fed5da0d6dc173a69f5f9670097696e19209a3496ae0f53d4802",
+    "lastCheckedAt": "2026-12-20T14:07:07.466Z",
+    "lastChangedAt": "2026-12-20T14:07:07.466Z",
     "consecutiveFailures": 0,
     "status": "ok",
     "changedThisRun": true
   },
   "https://ai.google.dev/gemini-api/docs/whats-new-gemini-3.5": {
-    "hash": "5658d491796ec00237a4e1231fd4a8b537f06a85052cfa4e735906f9d9ff8ecc",
-    "lastCheckedAt": "2026-12-18T14:44:18.808Z",
-    "lastChangedAt": "2026-12-18T14:44:18.808Z",
+    "hash": "6f55988d93a81c0a99c7be20c8d5c1944212b5287b04d460dce6f5d2ff9e91e1",
+    "lastCheckedAt": "2026-12-20T14:07:10.112Z",
+    "lastChangedAt": "2026-12-20T14:07:10.112Z",
     "consecutiveFailures": 0,
     "status": "ok",
     "changedThisRun": true

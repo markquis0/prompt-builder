@@ -3948,5 +3948,45 @@
     "newHash": "d82a9bf172eb448a59417af90d3cef17f462045f06568e8473f6e20249117629",
     "reviewed": false,
     "learnImpacting": false
+  },
+  {
+    "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview",
+    "vendor": "Anthropic",
+    "pageTitle": "Prompt engineering overview",
+    "detectedAt": "2026-12-20T14:07:04.595Z",
+    "oldHash": "88ee711b5bfc607af483103116480dc5c63286b9e37223f502a3e35f33f0a237",
+    "newHash": "939e3612e5895dd59a010ce67d41735dc0391a0eda86185000180be955f2c5ca",
+    "reviewed": false,
+    "learnImpacting": true
+  },
+  {
+    "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+    "vendor": "Anthropic",
+    "pageTitle": "Prompting best practices",
+    "detectedAt": "2026-12-20T14:07:06.568Z",
+    "oldHash": "dbad817b7459da7d12ae7c1b925dead678e5e19edc945dc0694afc131477165b",
+    "newHash": "ace7807a9b4a9010e1173abd45c09def836c35dabab3557152331f7496260f94",
+    "reviewed": false,
+    "learnImpacting": false
+  },
+  {
+    "url": "https://ai.google.dev/gemini-api/docs/prompting-strategies",
+    "vendor": "Google",
+    "pageTitle": "Prompt design strategies",
+    "detectedAt": "2026-12-20T14:07:07.466Z",
+    "oldHash": "0f6ca1b84f0bc27c1beaa4eea9492447527ed93c702c4aa6840105a069810162",
+    "newHash": "ed06c44d6b59fed5da0d6dc173a69f5f9670097696e19209a3496ae0f53d4802",
+    "reviewed": false,
+    "learnImpacting": false
+  },
+  {
+    "url": "https://ai.google.dev/gemini-api/docs/whats-new-gemini-3.5",
+    "vendor": "Google",
+    "pageTitle": "Gemini 3.5 Flash notes",
+    "detectedAt": "2026-12-20T14:07:10.112Z",
+    "oldHash": "5658d491796ec00237a4e1231fd4a8b537f06a85052cfa4e735906f9d9ff8ecc",
+    "newHash": "6f55988d93a81c0a99c7be20c8d5c1944212b5287b04d460dce6f5d2ff9e91e1",
+    "reviewed": false,
+    "learnImpacting": false
   }
 ]
