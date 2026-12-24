@@ -26,11 +26,11 @@
     "changedThisRun": true
   },
   "https://cookbook.openai.com/examples/gpt-5/gpt-5-2_prompting_guide.md": {
-    "hash": "24f438ae9580bd850d971373d732fec2aaef3b982620681082150dcc0281829d",
-    "etag": "W/\"3fd99728973516f88c821b3106dfa4c4\"",
-    "lastModified": "Sun, 11 Oct 2026 02:01:06 GMT",
-    "lastCheckedAt": "2026-12-21T17:38:40.780Z",
-    "lastChangedAt": "2026-10-11T14:42:19.828Z",
+    "hash": "584db299b64799c3e209b7b460c0ef822da66f486acc16f73093433e38d214c2",
+    "etag": "W/\"88d217e5a7a5b0673b5985110992c26a\"",
+    "lastModified": "Thu, 24 Dec 2026 15:28:12 GMT",
+    "lastCheckedAt": "2026-12-24T15:28:13.003Z",
+    "lastChangedAt": "2026-12-24T15:28:13.003Z",
     "consecutiveFailures": 0,
     "status": "ok",
     "changedThisRun": true
@@ -52,34 +52,34 @@
     "changedThisRun": true
   },
   "https://developer.meta.com/ai/docs/how-to-guides/prompting/": {
-    "hash": "d4a59761e3ac0ba090d73e21ccdf3c83793a0864f10cfcfd954313beb167f308",
-    "lastCheckedAt": "2026-12-21T17:38:44.277Z",
-    "lastChangedAt": "2026-12-21T17:38:44.277Z",
+    "hash": "476f3d03ac9ef4506d9b4029951b71d0581ff58a593a68fddd480add3ebf2d4a",
+    "lastCheckedAt": "2026-12-24T15:28:14.728Z",
+    "lastChangedAt": "2026-12-24T15:28:14.728Z",
     "consecutiveFailures": 0,
     "status": "ok",
     "changedThisRun": true
   },
   "https://docs.mistral.ai/models/best-practices/prompt-engineering": {
     "hash": "ce5cae197fe90358f33d0c99e2dd4ef2287dcc3f73ce0ff29bdec9dd4ad3a111",
-    "etag": "W/\"6wjzzn8qzsc6sm\"",
-    "lastCheckedAt": "2026-12-21T17:38:44.677Z",
+    "etag": "W/\"12w0tt5m3zuc6y2\"",
+    "lastCheckedAt": "2026-12-24T15:28:15.233Z",
     "lastChangedAt": "2026-12-21T17:38:44.677Z",
     "consecutiveFailures": 0,
     "status": "ok",
-    "changedThisRun": true
+    "changedThisRun": false
   },
   "https://docs.x.ai/docs/guides/prompt-engineering": {
-    "consecutiveFailures": 51,
-    "lastCheckedAt": "2026-12-21T17:38:44.998Z",
+    "consecutiveFailures": 52,
+    "lastCheckedAt": "2026-12-24T15:28:15.531Z",
     "status": "possibly_broken"
   },
   "https://api-docs.deepseek.com/prompt-library/": {
     "hash": "0a1850def0d8ff929a1141346cc33f4e3e37b1facbe1783e47471a5fccddefce",
     "etag": "\"2668146e25f74b39b1c750979de82ae7\"",
     "lastModified": "Fri, 20 Nov 2026 08:10:17 GMT",
-    "lastCheckedAt": "2026-12-21T17:38:45.902Z",
+    "lastCheckedAt": "2026-12-24T15:28:18.546Z",
     "lastChangedAt": "2026-11-15T15:25:06.006Z",
-    "consecutiveFailures": 12,
+    "consecutiveFailures": 13,
     "status": "possibly_broken",
     "changedThisRun": false
   },
@@ -87,7 +87,7 @@
     "hash": "4cbb5c4dcee0b49ae4575aeff4e890af8a5b8973119b7626cba634319a8a9804",
     "etag": "\"8afc643df7a7d9952c52d56b9cef25ac\"",
     "lastModified": "Thu, 17 Dec 2026 09:41:45 GMT",
-    "lastCheckedAt": "2026-12-21T17:38:47.053Z",
+    "lastCheckedAt": "2026-12-24T15:28:18.641Z",
     "lastChangedAt": "2026-12-16T03:30:11.617Z",
     "consecutiveFailures": 0,
     "status": "ok",

@@ -4088,5 +4088,25 @@
     "newHash": "698c1bf7fb1780ef0423b55649580595d071fdb2d1fcc833c9690e1bd973be00",
     "reviewed": false,
     "learnImpacting": false
+  },
+  {
+    "url": "https://cookbook.openai.com/examples/gpt-5/gpt-5-2_prompting_guide.md",
+    "vendor": "OpenAI",
+    "pageTitle": "GPT-5.2 prompting guide",
+    "detectedAt": "2026-12-24T15:28:13.003Z",
+    "oldHash": "24f438ae9580bd850d971373d732fec2aaef3b982620681082150dcc0281829d",
+    "newHash": "584db299b64799c3e209b7b460c0ef822da66f486acc16f73093433e38d214c2",
+    "reviewed": false,
+    "learnImpacting": false
+  },
+  {
+    "url": "https://developer.meta.com/ai/docs/how-to-guides/prompting/",
+    "vendor": "Meta",
+    "pageTitle": "Prompt engineering how-to",
+    "detectedAt": "2026-12-24T15:28:14.728Z",
+    "oldHash": "d4a59761e3ac0ba090d73e21ccdf3c83793a0864f10cfcfd954313beb167f308",
+    "newHash": "476f3d03ac9ef4506d9b4029951b71d0581ff58a593a68fddd480add3ebf2d4a",
+    "reviewed": false,
+    "learnImpacting": false
   }
 ]
