@@ -4208,5 +4208,25 @@
     "newHash": "93307540cc21da02ffd597e48fe52d6207a780c521f0147ad9a39b8ca26ecebc",
     "reviewed": false,
     "learnImpacting": false
+  },
+  {
+    "url": "https://developer.meta.com/ai/docs/how-to-guides/prompting/",
+    "vendor": "Meta",
+    "pageTitle": "Prompt engineering how-to",
+    "detectedAt": "2026-12-29T16:15:23.126Z",
+    "oldHash": "e30b9d73827b0342d669e555fb29b8dcb1c494c0d153255ba70b6ea91edd0c01",
+    "newHash": "6bf80a8469f78e6e149187112e5fca3b3f3d275f45e061c21d7a2f40ea2dc510",
+    "reviewed": false,
+    "learnImpacting": false
+  },
+  {
+    "url": "https://docs.mistral.ai/models/best-practices/prompt-engineering",
+    "vendor": "Mistral",
+    "pageTitle": "Prompt engineering best practices",
+    "detectedAt": "2026-12-29T16:15:23.572Z",
+    "oldHash": "ce5cae197fe90358f33d0c99e2dd4ef2287dcc3f73ce0ff29bdec9dd4ad3a111",
+    "newHash": "a3a69e0d8547f428e884d7956d6beacd0e2791346fe5e0becca84c76b4770f3e",
+    "reviewed": false,
+    "learnImpacting": false
   }
 ]

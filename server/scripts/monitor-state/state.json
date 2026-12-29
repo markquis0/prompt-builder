@@ -29,7 +29,7 @@
     "hash": "584db299b64799c3e209b7b460c0ef822da66f486acc16f73093433e38d214c2",
     "etag": "W/\"88d217e5a7a5b0673b5985110992c26a\"",
     "lastModified": "Thu, 24 Dec 2026 15:28:12 GMT",
-    "lastCheckedAt": "2026-12-27T15:07:03.111Z",
+    "lastCheckedAt": "2026-12-29T16:15:21.512Z",
     "lastChangedAt": "2026-12-24T15:28:13.003Z",
     "consecutiveFailures": 0,
     "status": "ok",
@@ -52,45 +52,45 @@
     "changedThisRun": false
   },
   "https://developer.meta.com/ai/docs/how-to-guides/prompting/": {
-    "hash": "e30b9d73827b0342d669e555fb29b8dcb1c494c0d153255ba70b6ea91edd0c01",
-    "lastCheckedAt": "2026-12-27T15:07:07.294Z",
-    "lastChangedAt": "2026-12-27T15:07:07.294Z",
+    "hash": "6bf80a8469f78e6e149187112e5fca3b3f3d275f45e061c21d7a2f40ea2dc510",
+    "lastCheckedAt": "2026-12-29T16:15:23.126Z",
+    "lastChangedAt": "2026-12-29T16:15:23.126Z",
     "consecutiveFailures": 0,
     "status": "ok",
     "changedThisRun": true
   },
   "https://docs.mistral.ai/models/best-practices/prompt-engineering": {
-    "hash": "ce5cae197fe90358f33d0c99e2dd4ef2287dcc3f73ce0ff29bdec9dd4ad3a111",
-    "etag": "W/\"12w0tt5m3zuc6y2\"",
-    "lastCheckedAt": "2026-12-27T15:07:07.404Z",
-    "lastChangedAt": "2026-12-21T17:38:44.677Z",
+    "hash": "a3a69e0d8547f428e884d7956d6beacd0e2791346fe5e0becca84c76b4770f3e",
+    "etag": "W/\"x27qknfwexc8vf\"",
+    "lastCheckedAt": "2026-12-29T16:15:23.572Z",
+    "lastChangedAt": "2026-12-29T16:15:23.572Z",
     "consecutiveFailures": 0,
     "status": "ok",
-    "changedThisRun": false
+    "changedThisRun": true
   },
   "https://docs.x.ai/docs/guides/prompt-engineering": {
-    "consecutiveFailures": 53,
-    "lastCheckedAt": "2026-12-27T15:07:07.812Z",
+    "consecutiveFailures": 54,
+    "lastCheckedAt": "2026-12-29T16:15:23.849Z",
     "status": "possibly_broken"
   },
   "https://api-docs.deepseek.com/prompt-library/": {
     "hash": "0a1850def0d8ff929a1141346cc33f4e3e37b1facbe1783e47471a5fccddefce",
     "etag": "\"2668146e25f74b39b1c750979de82ae7\"",
     "lastModified": "Fri, 20 Nov 2026 08:10:17 GMT",
-    "lastCheckedAt": "2026-12-27T15:07:09.068Z",
+    "lastCheckedAt": "2026-12-29T16:15:25.671Z",
     "lastChangedAt": "2026-11-15T15:25:06.006Z",
-    "consecutiveFailures": 14,
+    "consecutiveFailures": 15,
     "status": "possibly_broken",
     "changedThisRun": false
   },
   "https://api-docs.deepseek.com/": {
     "hash": "321c3b3ccbbabff35f34150632112e9f3350186e076eb0d19589720d95aa1545",
-    "etag": "\"ccb4bb1356056720770d2722b39e260f\"",
-    "lastModified": "Fri, 25 Dec 2026 13:15:51 GMT",
-    "lastCheckedAt": "2026-12-27T15:07:09.923Z",
+    "etag": "\"cf0bbf7b7556b7bada18dbf351422c28\"",
+    "lastModified": "Tue, 29 Dec 2026 06:06:15 GMT",
+    "lastCheckedAt": "2026-12-29T16:15:26.668Z",
     "lastChangedAt": "2026-12-27T15:07:09.923Z",
     "consecutiveFailures": 0,
     "status": "ok",
-    "changedThisRun": true
+    "changedThisRun": false
   }
 }
