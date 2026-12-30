@@ -4228,5 +4228,35 @@
     "newHash": "a3a69e0d8547f428e884d7956d6beacd0e2791346fe5e0becca84c76b4770f3e",
     "reviewed": false,
     "learnImpacting": false
+  },
+  {
+    "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview",
+    "vendor": "Anthropic",
+    "pageTitle": "Prompt engineering overview",
+    "detectedAt": "2026-12-30T15:58:20.453Z",
+    "oldHash": "7476ce4c52831d155a3e79709db320246382ae8b4644fd902101b340ac29bbf7",
+    "newHash": "321e33465801211533594f32126d7fce4e4731cd566fc07c244b5cec68d1b82e",
+    "reviewed": false,
+    "learnImpacting": true
+  },
+  {
+    "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+    "vendor": "Anthropic",
+    "pageTitle": "Prompting best practices",
+    "detectedAt": "2026-12-30T15:58:22.406Z",
+    "oldHash": "93307540cc21da02ffd597e48fe52d6207a780c521f0147ad9a39b8ca26ecebc",
+    "newHash": "f69b2f18ad40325e65191afaf5a30a2c5a3ef77377d7ab6fec5e358482543bd2",
+    "reviewed": false,
+    "learnImpacting": false
+  },
+  {
+    "url": "https://ai.google.dev/gemini-api/docs/whats-new-gemini-3.5",
+    "vendor": "Google",
+    "pageTitle": "Gemini 3.5 Flash notes",
+    "detectedAt": "2026-12-30T15:58:25.365Z",
+    "oldHash": "ad029e430653f46a9fb4deddc0b2ec88442aee3260bf58edcc65e9cb2bf42167",
+    "newHash": "d0d1ed0dc91109cc0a972cb2acff126da3b2fa7d6ed00cbf38d6e88ea7a312b0",
+    "reviewed": false,
+    "learnImpacting": false
   }
 ]

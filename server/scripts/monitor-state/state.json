@@ -1,16 +1,16 @@
 {
   "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview": {
-    "hash": "7476ce4c52831d155a3e79709db320246382ae8b4644fd902101b340ac29bbf7",
-    "lastCheckedAt": "2026-12-28T18:39:31.584Z",
-    "lastChangedAt": "2026-12-28T18:39:31.584Z",
+    "hash": "321e33465801211533594f32126d7fce4e4731cd566fc07c244b5cec68d1b82e",
+    "lastCheckedAt": "2026-12-30T15:58:20.453Z",
+    "lastChangedAt": "2026-12-30T15:58:20.453Z",
     "consecutiveFailures": 0,
     "status": "ok",
     "changedThisRun": true
   },
   "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices": {
-    "hash": "93307540cc21da02ffd597e48fe52d6207a780c521f0147ad9a39b8ca26ecebc",
-    "lastCheckedAt": "2026-12-28T18:39:33.552Z",
-    "lastChangedAt": "2026-12-28T18:39:33.552Z",
+    "hash": "f69b2f18ad40325e65191afaf5a30a2c5a3ef77377d7ab6fec5e358482543bd2",
+    "lastCheckedAt": "2026-12-30T15:58:22.406Z",
+    "lastChangedAt": "2026-12-30T15:58:22.406Z",
     "consecutiveFailures": 0,
     "status": "ok",
     "changedThisRun": true
@@ -19,7 +19,7 @@
     "hash": "f8fe75f6ad6f44ad1cfb7d0454e5235fe3317f43fe536b23b4f78d031fd760c0",
     "etag": "W/\"bfe490b06b21ba5930faacd34c37d314\"",
     "lastModified": "Sat, 12 Dec 2026 01:12:46 GMT",
-    "lastCheckedAt": "2026-12-28T18:39:33.844Z",
+    "lastCheckedAt": "2026-12-30T15:58:22.728Z",
     "lastChangedAt": "2026-12-12T01:13:24.827Z",
     "consecutiveFailures": 0,
     "status": "ok",
@@ -37,19 +37,19 @@
   },
   "https://ai.google.dev/gemini-api/docs/prompting-strategies": {
     "hash": "d15759b26ab03d26d84d290f4c03569d9cb6bab792092b42ffd231a9ce348a36",
-    "lastCheckedAt": "2026-12-28T18:39:34.497Z",
+    "lastCheckedAt": "2026-12-30T15:58:23.721Z",
     "lastChangedAt": "2026-12-25T15:30:00.855Z",
     "consecutiveFailures": 0,
     "status": "ok",
     "changedThisRun": false
   },
   "https://ai.google.dev/gemini-api/docs/whats-new-gemini-3.5": {
-    "hash": "ad029e430653f46a9fb4deddc0b2ec88442aee3260bf58edcc65e9cb2bf42167",
-    "lastCheckedAt": "2026-12-28T18:39:36.177Z",
-    "lastChangedAt": "2026-12-25T15:30:02.466Z",
+    "hash": "d0d1ed0dc91109cc0a972cb2acff126da3b2fa7d6ed00cbf38d6e88ea7a312b0",
+    "lastCheckedAt": "2026-12-30T15:58:25.365Z",
+    "lastChangedAt": "2026-12-30T15:58:25.365Z",
     "consecutiveFailures": 0,
     "status": "ok",
-    "changedThisRun": false
+    "changedThisRun": true
   },
   "https://developer.meta.com/ai/docs/how-to-guides/prompting/": {
     "hash": "6bf80a8469f78e6e149187112e5fca3b3f3d275f45e061c21d7a2f40ea2dc510",
