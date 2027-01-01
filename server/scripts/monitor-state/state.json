@@ -1,16 +1,16 @@
 {
   "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview": {
-    "hash": "a85297639c8fe3f70defd43622766bbd1e700df8e2d48d09ce1e5da3824ced5c",
-    "lastCheckedAt": "2026-12-31T16:01:10.982Z",
-    "lastChangedAt": "2026-12-31T16:01:10.982Z",
+    "hash": "80f30be6ea929f81bd22ad02d67fbd802374784abf5c28a37241e52938404150",
+    "lastCheckedAt": "2027-01-01T16:24:44.935Z",
+    "lastChangedAt": "2027-01-01T16:24:44.935Z",
     "consecutiveFailures": 0,
     "status": "ok",
     "changedThisRun": true
   },
   "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices": {
-    "hash": "8a71db0b5744dbc32f6c78a430831581c85741e18689e044dc6b1faf72d05b51",
-    "lastCheckedAt": "2026-12-31T16:01:12.990Z",
-    "lastChangedAt": "2026-12-31T16:01:12.990Z",
+    "hash": "7417017baecd35c0faf942a1b0392a6c20de78741ede9b01a44888ea099a8f02",
+    "lastCheckedAt": "2027-01-01T16:24:46.856Z",
+    "lastChangedAt": "2027-01-01T16:24:46.856Z",
     "consecutiveFailures": 0,
     "status": "ok",
     "changedThisRun": true
@@ -19,7 +19,7 @@
     "hash": "f8fe75f6ad6f44ad1cfb7d0454e5235fe3317f43fe536b23b4f78d031fd760c0",
     "etag": "W/\"bfe490b06b21ba5930faacd34c37d314\"",
     "lastModified": "Sat, 12 Dec 2026 01:12:46 GMT",
-    "lastCheckedAt": "2026-12-31T16:01:13.276Z",
+    "lastCheckedAt": "2027-01-01T16:24:47.033Z",
     "lastChangedAt": "2026-12-12T01:13:24.827Z",
     "consecutiveFailures": 0,
     "status": "ok",
@@ -29,7 +29,7 @@
     "hash": "584db299b64799c3e209b7b460c0ef822da66f486acc16f73093433e38d214c2",
     "etag": "W/\"88d217e5a7a5b0673b5985110992c26a\"",
     "lastModified": "Thu, 24 Dec 2026 15:28:12 GMT",
-    "lastCheckedAt": "2026-12-29T16:15:21.512Z",
+    "lastCheckedAt": "2027-01-01T16:24:47.178Z",
     "lastChangedAt": "2026-12-24T15:28:13.003Z",
     "consecutiveFailures": 0,
     "status": "ok",
@@ -37,7 +37,7 @@
   },
   "https://ai.google.dev/gemini-api/docs/prompting-strategies": {
     "hash": "d15759b26ab03d26d84d290f4c03569d9cb6bab792092b42ffd231a9ce348a36",
-    "lastCheckedAt": "2026-12-31T16:01:14.013Z",
+    "lastCheckedAt": "2027-01-01T16:24:47.552Z",
     "lastChangedAt": "2026-12-25T15:30:00.855Z",
     "consecutiveFailures": 0,
     "status": "ok",
@@ -45,16 +45,16 @@
   },
   "https://ai.google.dev/gemini-api/docs/whats-new-gemini-3.5": {
     "hash": "d0d1ed0dc91109cc0a972cb2acff126da3b2fa7d6ed00cbf38d6e88ea7a312b0",
-    "lastCheckedAt": "2026-12-31T16:01:15.791Z",
+    "lastCheckedAt": "2027-01-01T16:24:49.474Z",
     "lastChangedAt": "2026-12-30T15:58:25.365Z",
     "consecutiveFailures": 0,
     "status": "ok",
     "changedThisRun": false
   },
   "https://developer.meta.com/ai/docs/how-to-guides/prompting/": {
-    "hash": "6bf80a8469f78e6e149187112e5fca3b3f3d275f45e061c21d7a2f40ea2dc510",
-    "lastCheckedAt": "2026-12-29T16:15:23.126Z",
-    "lastChangedAt": "2026-12-29T16:15:23.126Z",
+    "hash": "1ef7fe356de7593a71ef1bc9b944894968a3705e33ded22bed21c52a691a04b6",
+    "lastCheckedAt": "2027-01-01T16:24:51.224Z",
+    "lastChangedAt": "2027-01-01T16:24:51.224Z",
     "consecutiveFailures": 0,
     "status": "ok",
     "changedThisRun": true
@@ -62,35 +62,35 @@
   "https://docs.mistral.ai/models/best-practices/prompt-engineering": {
     "hash": "a3a69e0d8547f428e884d7956d6beacd0e2791346fe5e0becca84c76b4770f3e",
     "etag": "W/\"x27qknfwexc8vf\"",
-    "lastCheckedAt": "2026-12-29T16:15:23.572Z",
+    "lastCheckedAt": "2027-01-01T16:24:51.483Z",
     "lastChangedAt": "2026-12-29T16:15:23.572Z",
     "consecutiveFailures": 0,
     "status": "ok",
-    "changedThisRun": true
+    "changedThisRun": false
   },
   "https://docs.x.ai/docs/guides/prompt-engineering": {
-    "consecutiveFailures": 54,
-    "lastCheckedAt": "2026-12-29T16:15:23.849Z",
+    "consecutiveFailures": 55,
+    "lastCheckedAt": "2027-01-01T16:24:51.806Z",
     "status": "possibly_broken"
   },
   "https://api-docs.deepseek.com/prompt-library/": {
     "hash": "0a1850def0d8ff929a1141346cc33f4e3e37b1facbe1783e47471a5fccddefce",
     "etag": "\"2668146e25f74b39b1c750979de82ae7\"",
     "lastModified": "Fri, 20 Nov 2026 08:10:17 GMT",
-    "lastCheckedAt": "2026-12-29T16:15:25.671Z",
+    "lastCheckedAt": "2027-01-01T16:24:53.150Z",
     "lastChangedAt": "2026-11-15T15:25:06.006Z",
-    "consecutiveFailures": 15,
+    "consecutiveFailures": 16,
     "status": "possibly_broken",
     "changedThisRun": false
   },
   "https://api-docs.deepseek.com/": {
-    "hash": "321c3b3ccbbabff35f34150632112e9f3350186e076eb0d19589720d95aa1545",
-    "etag": "\"cf0bbf7b7556b7bada18dbf351422c28\"",
-    "lastModified": "Tue, 29 Dec 2026 06:06:15 GMT",
-    "lastCheckedAt": "2026-12-29T16:15:26.668Z",
-    "lastChangedAt": "2026-12-27T15:07:09.923Z",
+    "hash": "fe1abf9228efa07a6b7eab6f50becb6fd562a110df2d0d17c0bdb57ebec7b49b",
+    "etag": "\"6533168ce84682713dffb2c3a9b1d118\"",
+    "lastModified": "Fri, 01 Jan 2027 01:42:01 GMT",
+    "lastCheckedAt": "2027-01-01T16:24:53.916Z",
+    "lastChangedAt": "2027-01-01T16:24:53.916Z",
     "consecutiveFailures": 0,
     "status": "ok",
-    "changedThisRun": false
+    "changedThisRun": true
   }
 }
